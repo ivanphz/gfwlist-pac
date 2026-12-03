@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-02T15:55:46.821Z",
+  "builtAt": "2026-12-03T20:24:47.549Z",
   "upstream": "https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt",
   "proxyChain": "PROXY 127.0.0.1:1085; PROXY 127.0.0.1:1",
   "proxyChainWarnings": [],
@@ -49,7 +49,7 @@
     "loyalsoldier-direct": {
       "mode": "report",
       "side": "direct",
-      "totalEntries": 110206,
+      "totalEntries": 110210,
       "sameDomainConflicts": 36,
       "subdomainCarveOuts": 59,
       "sameDomainList": [
