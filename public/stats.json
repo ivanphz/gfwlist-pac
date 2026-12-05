@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-03T20:24:47.549Z",
+  "builtAt": "2026-12-05T02:15:09.889Z",
   "upstream": "https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt",
   "proxyChain": "PROXY 127.0.0.1:1085; PROXY 127.0.0.1:1",
   "proxyChainWarnings": [],
@@ -7,7 +7,7 @@
   "defaultAction": "direct",
   "ipv6": "direct",
   "counts": {
-    "proxyDomains": 4394,
+    "proxyDomains": 4397,
     "directDomains": 65,
     "proxyExact": 0,
     "directExact": 0,
@@ -49,7 +49,7 @@
     "loyalsoldier-direct": {
       "mode": "report",
       "side": "direct",
-      "totalEntries": 110210,
+      "totalEntries": 110116,
       "sameDomainConflicts": 36,
       "subdomainCarveOuts": 59,
       "sameDomainList": [
@@ -151,7 +151,7 @@
         "www-googletagmanager.l.google.com",
         "www.gstatic.com"
       ],
-      "unparsed": 56
+      "unparsed": 55
     }
   },
   "redundantDropped": 48,
@@ -161,5 +161,5 @@
     "gle  (bad-domain)",
     "google  (bad-domain)"
   ],
-  "bytes": 83228
+  "bytes": 83290
 }
