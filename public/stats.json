@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05T02:15:09.889Z",
+  "builtAt": "2026-12-06T01:28:40.224Z",
   "upstream": "https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt",
   "proxyChain": "PROXY 127.0.0.1:1085; PROXY 127.0.0.1:1",
   "proxyChainWarnings": [],
