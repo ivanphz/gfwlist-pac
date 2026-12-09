@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-08T06:38:48.130Z",
+  "builtAt": "2026-12-09T04:32:09.794Z",
   "upstream": "https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt",
   "proxyChain": "PROXY 127.0.0.1:1085; PROXY 127.0.0.1:1",
   "proxyChainWarnings": [],
@@ -49,12 +49,11 @@
     "loyalsoldier-direct": {
       "mode": "report",
       "side": "direct",
-      "totalEntries": 109432,
-      "sameDomainConflicts": 36,
+      "totalEntries": 108753,
+      "sameDomainConflicts": 35,
       "subdomainCarveOuts": 59,
       "sameDomainList": [
         "as.mr",
-        "bilinovel.com",
         "chinamule.com",
         "furrybar.com",
         "futu5.com",
