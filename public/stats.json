@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T23:23:27.726Z",
+  "builtAt": "2026-12-29T02:45:23.042Z",
   "upstream": "https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt",
   "proxyChain": "PROXY 127.0.0.1:1085; PROXY 127.0.0.1:1",
   "proxyChainWarnings": [],
@@ -49,8 +49,8 @@
     "loyalsoldier-direct": {
       "mode": "report",
       "side": "direct",
-      "totalEntries": 108045,
-      "sameDomainConflicts": 34,
+      "totalEntries": 107993,
+      "sameDomainConflicts": 35,
       "subdomainCarveOuts": 0,
       "sameDomainList": [
         "as.mr",
@@ -74,6 +74,7 @@
         "lbkrs.com",
         "ldplayer.net",
         "liuxiaotong.com",
+        "lovart.ai",
         "moomoo.com",
         "moomooequity.com",
         "moomootrustee.com",
@@ -89,7 +90,7 @@
         "zhijianfengyi.com"
       ],
       "carveOutList": [],
-      "unparsed": 51
+      "unparsed": 601
     }
   },
   "redundantDropped": 48,
