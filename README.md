@@ -14,7 +14,7 @@ rules/custom-*.txt ────┘              │
 
 > 本文件由 `docs/README.template.md` 自动生成，别直接改 README.md。
 > 当前数据：4444 条代理域名 / 64 条直连，
-> PAC 体积 82.2 KB，最后构建 2027-01-01。
+> PAC 体积 82.2 KB，最后构建 2027-01-02。
 
 ---
 
